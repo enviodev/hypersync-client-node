@@ -98,7 +98,7 @@ See the full list of [supported networks and URLs](https://docs.envio.dev/docs/H
 
 The Node.js client is a natural fit for JavaScript and TypeScript applications that need fast, direct access to blockchain data:
 
-- **Real-time event monitoring**: Stream block heights and query events as they land, like this [Polymarket trade tracker](https://docs.envio.dev/blog/track-polymarket-trades-hypersync) built with the Node.js client
+- **Real-time event monitoring**: Stream block heights and query events as they land, like the [Polymarket whale tracker](https://github.com/enviodev/poly-whale-tracker), which uses the Node.js client to show large buys on Polygon
 - **Blockchain data analytics**: Scan entire chain histories in seconds, not hours
 - **ETL pipelines**: Extract on-chain data and export to Parquet for downstream processing
 - **Block explorers**: Power responsive interfaces with comprehensive real-time data access
